@@ -1,0 +1,78 @@
+commit 7409bb2b57425e84abf57d7d228301522119159d
+Author: mwormley008 <mwormley008@gmail.com>
+Date:   Sun Jan 26 17:10:24 2025 -0600
+
+    retrospective addition
+
+commit c27a66e5f96066497efaa28cef1c5f3588dd74e2
+Author: Worm <worml3@wgu.edu>
+Date:   Mon Jan 6 12:11:11 2025 -0600
+
+    added screenshots summary document
+
+commit b5c1ba715026cb542d918db38072292549a3da95
+Author: Worm <worml3@wgu.edu>
+Date:   Mon Jan 6 12:03:00 2025 -0600
+
+    retrospective
+
+commit b5a022c87e403046d4e8aed2823ca4ff4855c95f
+Merge: 6b1125b 3c76d63
+Author: Worm <worml3@wgu.edu>
+Date:   Mon Jan 6 11:24:12 2025 -0600
+
+    Merge branch 'Test' into Working
+
+commit 6b1125bf3d737b6c610081f14b781e0575d046b3
+Author: Worm <worml3@wgu.edu>
+Date:   Mon Jan 6 11:16:01 2025 -0600
+
+    Readme
+
+commit 3c76d630cbcc999aaeba7e34462ae37a3d944dd2
+Author: Worm <worml3@wgu.edu>
+Date:   Mon Jan 6 11:06:20 2025 -0600
+
+    Test branch
+
+commit 970572942954bbdafcd420ee6f125ab844e5809e
+Author: Worm <worml3@wgu.edu>
+Date:   Mon Jan 6 11:00:53 2025 -0600
+
+    added comment 3 to customers.html
+
+commit 5e51e845480800a621d737d83e97a1e93b634bc2
+Author: Worm <worml3@wgu.edu>
+Date:   Mon Jan 6 10:59:58 2025 -0600
+
+    added comment 2 to contact.html
+
+commit 6e66932d677a3875d03c84afaedf8c544898f292
+Author: Worm <worml3@wgu.edu>
+Date:   Mon Jan 6 10:58:11 2025 -0600
+
+    added comment 1 to about.html
+
+commit 3468973462cec69860d7d01a83d673fb7dfdfd45
+Author: Worm <worml3@wgu.edu>
+Date:   Mon Jan 6 10:57:39 2025 -0600
+
+    cleared comments
+
+commit 8ce06118ddf111eabbb9a0141218c07c189d7765
+Author: Worm <worml3@wgu.edu>
+Date:   Mon Jan 6 10:55:24 2025 -0600
+
+    added comment to contact, about, customers
+
+commit 194e1b48597d51a13e257693e74da80d2882b5c7
+Author: matt.alexander8 <matt@twocom.com>
+Date:   Thu Aug 24 14:47:21 2023 -0400
+
+    Added intial project
+
+commit 959a15aab3bfa9f105acbbf5d66930b053d28249
+Author: Matt Alexander <matt@twocom.com>
+Date:   Thu Aug 24 17:21:16 2023 +0000
+
+    Initial commit
